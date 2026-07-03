@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+daily.log
+journal.db
+dashboard.html
+
+.DS_Store
